@@ -1,0 +1,75 @@
+:root {
+  --bg: #fff;
+  --ink: #14213d;
+  --line: #8892a6;
+  color-scheme: light dark;
+  font-family: 'Noto Sans Ethiopic','Noto Sans',system-ui,sans-serif 
+}
+
+@media (prefers-color-scheme:dark) {
+  :root {
+    --bg: #101827;
+    --ink: #eef2fa;
+  }
+}
+* {
+  box-sizing: border-box
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink)
+}
+
+main {
+  max-width: 26rem;
+  margin: auto;
+  padding: 1.25rem
+}
+
+label {
+  display: block;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+input, select, button {
+  display: block;
+  width: 100%;
+  margin-top: .35rem;
+  padding: .85rem;
+  font: inherit;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--bg);
+  color: var(--ink)
+}
+
+button {
+  background: #1d4ed8;
+  border-color: #1d4ed8;
+  color: #fff;
+  font-weight: 700;
+}
+
+section {
+  margin-top: 1.25rem;
+  padding: 1.5rem 1.25rem;
+  color: #fff;
+  background: #b42318;
+}
+
+section h2 {
+  margin: 0;
+  font-size: 2rem;
+}
+
+.VERIFIED {
+  background:#12703d
+}
+
+.UNCONFIRMED {
+  background:#f5c542;
+  color:#1a1400
+}
